@@ -1,8 +1,4 @@
-**⚠️ DRAFT:** this documents tokens from [a specific branch](https://github.com/Zegnat/php-mintoken/tree/secure-tokens).
-
-***
-
-A token is divided in 2 parts:
+The token is divided in 2 parts:
 
 1. an identifier consisting of 32 bytes, and
 2. a secret consisting of 72 bytes.
