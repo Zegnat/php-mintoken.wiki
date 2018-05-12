@@ -24,3 +24,17 @@ The secret contains exactly 72 random bytes, though never null bytes. This maxim
 On token verification, the identifier is used to retrieve its specific secret from storage. The bytes that are send as part of the token are then compared to the stored hash in a way safe against timing attacks.
 
 If the token storage is compromised an attacker cannot recreate the exact tokens without cracking every hash separately.
+
+## Example
+
+This token may be provided to a client:
+
+```
+1248c41dac3cb18a49dce6baf3849f9231faf6553975021fc0c1578871fdd7cf_7b7aeeb609e6b44307bb1f79c1ad27288f174bb35f86c5d8ea2e393c310a8843996fca7ee2d7532f8ebb5cf2f5d93b60343ddba383fcb216a427d0525debd7b9c0dc795cebb2ff97
+```
+
+It is stored by the endpoint as:
+
+| token_id | token_hash |
+|:--- |:--- |
+| `1248c41dac3cb18a49dce6baf3849f9231faf6553975021fc0c1578871fdd7cf` | `$2y$10$5LJxeNs/aNWHZvilyM.E7ODUpLl9P3PYDI9e6u4ULofltzY0IYn6S` |
